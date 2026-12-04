@@ -423,7 +423,7 @@ export const CHECKPOINT_SITUATIONS: CheckpointSituation[] = [
     instruction: 'ให้นักเรียนฟังสรุปจากคลิป youtube แล้ว กดปุ่ม ‘ถัดไป’.',
     autoReadInstruction: false,
     mediaType: 'youtube',
-    embedUrl: 'https://youtu.be/pv-n7IjLNog?autoplay=1&rel=0&playsinline=1',
+    embedUrl: 'https://www.youtube.com/watch?v=pv-n7IjLNog?autoplay=1&rel=0&playsinline=1',
     externalUrl: 'https://youtube.com/shorts/kOlE8eO5wQc',
     type: 'summary-video',
     actionButtonLabel: 'ถัดไป',
