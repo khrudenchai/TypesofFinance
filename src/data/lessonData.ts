@@ -424,7 +424,7 @@ export const CHECKPOINT_SITUATIONS: CheckpointSituation[] = [
     autoReadInstruction: false,
     mediaType: 'youtube',
     embedUrl: 'https://www.youtube.com/embed/pv-n7IjLNog?autoplay=1&rel=0&playsinline=1',
-    externalUrl: 'https://youtu.be/pv-n7IjLNog?si=NyKZFaNmnNTj19j9',
+    externalUrl: 'https://www.youtube.com/watch?v=pv-n7IjLNog',
     type: 'summary-video',
     actionButtonLabel: 'ถัดไป',
   },
